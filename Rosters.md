@@ -1,0 +1,1 @@
+From the weekly view, choose the week and location, then click OK. A printable table of the entire week's camp rosters will be available. Choose print from the File menu to print out the roster.
